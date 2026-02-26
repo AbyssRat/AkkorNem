@@ -1,0 +1,7 @@
+C:\Users\moldor609\OneDrive - BGaSzC Logisztikai és Kereskedelmi Technikum és Szakiskola\Asztal\2026-02-20_4\asztali\Dolgozok\Dolgozok\bin\Debug\Dolgozok.exe.config
+C:\Users\moldor609\OneDrive - BGaSzC Logisztikai és Kereskedelmi Technikum és Szakiskola\Asztal\2026-02-20_4\asztali\Dolgozok\Dolgozok\bin\Debug\Dolgozok.exe
+C:\Users\moldor609\OneDrive - BGaSzC Logisztikai és Kereskedelmi Technikum és Szakiskola\Asztal\2026-02-20_4\asztali\Dolgozok\Dolgozok\bin\Debug\Dolgozok.pdb
+C:\Users\moldor609\OneDrive - BGaSzC Logisztikai és Kereskedelmi Technikum és Szakiskola\Asztal\2026-02-20_4\asztali\Dolgozok\Dolgozok\obj\Debug\Dolgozok.csproj.AssemblyReference.cache
+C:\Users\moldor609\OneDrive - BGaSzC Logisztikai és Kereskedelmi Technikum és Szakiskola\Asztal\2026-02-20_4\asztali\Dolgozok\Dolgozok\obj\Debug\Dolgozok.csproj.CoreCompileInputs.cache
+C:\Users\moldor609\OneDrive - BGaSzC Logisztikai és Kereskedelmi Technikum és Szakiskola\Asztal\2026-02-20_4\asztali\Dolgozok\Dolgozok\obj\Debug\Dolgozok.exe
+C:\Users\moldor609\OneDrive - BGaSzC Logisztikai és Kereskedelmi Technikum és Szakiskola\Asztal\2026-02-20_4\asztali\Dolgozok\Dolgozok\obj\Debug\Dolgozok.pdb
